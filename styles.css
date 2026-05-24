@@ -1,0 +1,27 @@
+body {
+    background-color: aquamarine;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 300px);
+    justify-content: center;
+    gap: 2px;
+}
+
+
+.product {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+
+.product p {
+    font-weight: 300px;
+}
+
+img {
+    height: 400px;
+    border-radius: 10px;
+}
